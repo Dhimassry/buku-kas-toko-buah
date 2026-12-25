@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!*.php
+!assets/
+!assets/logo.png
+!docker/
+!docker/apache.conf
+!docker/php.ini
